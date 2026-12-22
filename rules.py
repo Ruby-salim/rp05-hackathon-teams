@@ -14,8 +14,6 @@ def can_register(members: int, has_designer: bool, hours_before_start: int) -> b
     """
     if hours_before_start < SIGNUP_CLOSES_HOURS_BEFORE:
         return False
-    if not has_designer:
-        return False
     return MIN_MEMBERS <= members <= MAX_MEMBERS
 
 
