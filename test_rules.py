@@ -12,7 +12,7 @@ from rules import can_register, team_status
 # can_register(members, has_designer, hours_before_start)  ->  True or False
 LIMIT_CASES = [
     (4, True, 72, True),  # example: normal team
-    (3, True, 48, True),  # TC1
+    (3, False, 48, True),  # TC1
     (2, True, 48, False),  # TC2
 ]
 
