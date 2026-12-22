@@ -9,12 +9,10 @@ GRACE_HOURS = 24
 def can_register(members: int, has_designer: bool, hours_before_start: int) -> bool:
     """Return True if a new team is allowed to register.
 
-    A team needs 3 to 5 members and at least one designer,
+    A team needs 3 to 5 members,
     and sign-up closes 48 hours before the hackathon starts.
     """
     if hours_before_start < SIGNUP_CLOSES_HOURS_BEFORE:
-        return False
-    if not has_designer:
         return False
     return MIN_MEMBERS <= members <= MAX_MEMBERS
 
